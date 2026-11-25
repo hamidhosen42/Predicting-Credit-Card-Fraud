@@ -1,0 +1,11 @@
+ADVERSARIAL AUC (train vs test): 0.50049
+account_balance_usd      76053.0
+merchant_risk_score      75255.0
+distance_from_home_km    73411.0
+hours_since_last_txn     73385.0
+velocity_score           71258.0
+amount_usd               70065.0
+customer_age             56466.0
+card_age_months          44475.0
+public(20%,assumed): n=59996 est_pos=1001 AUC SE at 0.95 = 0.00481
+private(80%,assumed): n=239987 est_pos=4007 AUC SE at 0.95 = 0.00241

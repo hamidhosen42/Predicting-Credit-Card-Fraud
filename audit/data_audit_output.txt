@@ -1,0 +1,230 @@
+=== SHAPES === (699960, 26) (299984, 25) (299984, 2)
+train id range 0 699959 test id range 699960 999943
+ids contiguous: True True
+sample_sub ids == test ids: True sample value unique: [0.01669953]
+
+=== DTYPES / MISSING / NUNIQUE ===
+                             col    dtype  n_unique_tr  n_unique_te  miss_tr  miss_te    min       max
+0                     amount_usd  float64        13387        10510        0        0    1.0   6872.69
+1           hours_since_last_txn  float64         3633         3331        0        0   0.01     51.98
+2             txn_count_last_24h    int64           12           11        0        0      0        11
+3          distance_from_home_km  float64         4365         4108        0        0    0.0     57.93
+4                card_age_months    int64           49           49        0        0     25        73
+5                   customer_age    int64           64           64        0        0     18        81
+6            account_balance_usd  float64        43317        31803        0        0  58.25  99701.39
+7                cvv_retry_count    int64            4            4        0        0      0         3
+8                 velocity_score  float64          666          644        0        0    0.0      72.9
+9               time_of_day_hour    int64           24           24        0        0      0        23
+10                   day_of_week    int64            7            7        0        0      0         6
+11           merchant_risk_score  float64          950          917        0        0    0.0     100.0
+12                prior_disputes    int64            5            5        0        0      0         4
+13             merchant_category   object           12           12        0        0   None      None
+14                     card_type   object            5            5        0        0   None      None
+15                   auth_method   object            5            5        0        0   None      None
+16                       channel   object            5            5        0        0   None      None
+17                   device_type   object            8            8        0        0   None      None
+18        is_foreign_transaction     bool            2            2        0        0  False      True
+19               is_new_merchant     bool            2            2        0        0  False      True
+20                      used_vpn     bool            2            2        0        0  False      True
+21           ip_country_mismatch     bool            2            2        0        0  False      True
+22     billing_shipping_mismatch     bool            2            2        0        0  False      True
+23  is_ai_generated_scam_attempt     bool            2            2        0        0  False      True
+
+=== TARGET ===
+is_fraud
+0.0    688271
+1.0     11689
+Name: count, dtype: int64
+target unique values: [0. 1.]
+fraud rate: 0.016699525687182123
+numeric: ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes']
+categorical: ['merchant_category', 'card_type', 'auth_method', 'channel', 'device_type']
+boolean: ['is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt']
+
+=== NUMERIC DESCRIBE (train) ===
+                          count         mean          std    min     25%      50%      75%       max
+amount_usd             699960.0    79.893068   205.173538   1.00   15.81    27.25    43.11   6872.69
+hours_since_last_txn   699960.0     6.633734     6.290133   0.01    2.11     4.73     9.19     51.98
+txn_count_last_24h     699960.0     2.984092     1.498998   0.00    2.00     3.00     4.00     11.00
+distance_from_home_km  699960.0    13.587575    11.617325   0.00    4.43    10.22    19.75     57.93
+card_age_months        699960.0    46.862982     5.579190  25.00   43.00    47.00    51.00     73.00
+customer_age           699960.0    51.430286    17.899150  18.00   38.00    52.00    66.00     81.00
+account_balance_usd    699960.0  2064.998070  3400.132922  58.25  834.12  1382.74  2517.02  99701.39
+cvv_retry_count        699960.0     0.085472     0.289524   0.00    0.00     0.00     0.00      3.00
+velocity_score         699960.0    18.929445    10.864385   0.00   11.40    18.60    26.00     72.90
+time_of_day_hour       699960.0    11.761915     6.869164   0.00    6.00    12.00    18.00     23.00
+day_of_week            699960.0     2.981733     2.001652   0.00    1.00     3.00     5.00      6.00
+merchant_risk_score    699960.0    35.217648    12.628361   0.00   26.40    34.20    42.70    100.00
+prior_disputes         699960.0     0.152769     0.381126   0.00    0.00     0.00     0.00      4.00
+
+=== DECIMAL PRECISION (fraction of values that are integers / #decimals) ===
+amount_usd                   max_dec=2 mode_dec=2 frac_int=0.0094
+hours_since_last_txn         max_dec=2 mode_dec=2 frac_int=0.0041
+txn_count_last_24h           max_dec=0 mode_dec=0 frac_int=1.0000
+distance_from_home_km        max_dec=2 mode_dec=2 frac_int=0.0073
+card_age_months              max_dec=0 mode_dec=0 frac_int=1.0000
+customer_age                 max_dec=0 mode_dec=0 frac_int=1.0000
+account_balance_usd          max_dec=2 mode_dec=2 frac_int=0.0170
+cvv_retry_count              max_dec=0 mode_dec=0 frac_int=1.0000
+velocity_score               max_dec=1 mode_dec=1 frac_int=0.1596
+time_of_day_hour             max_dec=0 mode_dec=0 frac_int=1.0000
+day_of_week                  max_dec=0 mode_dec=0 frac_int=1.0000
+merchant_risk_score          max_dec=2 mode_dec=1 frac_int=0.1036
+prior_disputes               max_dec=0 mode_dec=0 frac_int=1.0000
+
+=== CATEGORICAL LEVELS + FRAUD RATE + TRAIN/TEST FREQ ===
+--- merchant_category (unseen in test: set())
+                     mean    size  tr_freq  te_freq
+merchant_category                                  
+Crypto Exchange    0.0653    5285   0.0076   0.0075
+Electronics        0.0308   48693   0.0696   0.0696
+Fuel               0.0124   59880   0.0855   0.0862
+Gaming             0.0551   23784   0.0340   0.0340
+Gift Cards         0.0730    9456   0.0135   0.0136
+Groceries          0.0111  142578   0.2037   0.2045
+Healthcare         0.0129   35889   0.0513   0.0515
+Online Retail      0.0111  155097   0.2216   0.2220
+Restaurants        0.0114  101360   0.1448   0.1438
+Streaming          0.0225   47196   0.0674   0.0665
+Travel             0.0186   28715   0.0410   0.0409
+Utilities          0.0138   42027   0.0600   0.0598
+--- card_type (unseen in test: set())
+              mean    size  tr_freq  te_freq
+card_type                                   
+Amex        0.0190   45797   0.0654   0.0651
+Discover    0.0146   17235   0.0246   0.0249
+Mastercard  0.0160  254857   0.3641   0.3636
+RuPay       0.0168   37070   0.0530   0.0526
+Visa        0.0170  345001   0.4929   0.4938
+--- auth_method (unseen in test: set())
+                     mean    size  tr_freq  te_freq
+auth_method                                        
+3D Secure          0.0147  210036   0.3001   0.3002
+Biometric          0.0050   93666   0.1338   0.1341
+No Authentication  0.0644   67060   0.0958   0.0935
+OTP                0.0141  175178   0.2503   0.2517
+PIN                0.0087  154020   0.2200   0.2206
+--- channel (unseen in test: set())
+               mean    size  tr_freq  te_freq
+channel                                      
+ATM          0.0159   30220   0.0432   0.0431
+Contactless  0.0155  105620   0.1509   0.1522
+In-App       0.0163   83716   0.1196   0.1187
+Online       0.0174  273939   0.3914   0.3902
+POS          0.0166  206465   0.2950   0.2958
+--- device_type (unseen in test: set())
+                 mean    size  tr_freq  te_freq
+device_type                                    
+ATM Machine    0.0170   20877   0.0298   0.0300
+Android Phone  0.0161  237454   0.3392   0.3383
+Mac            0.0171   33973   0.0485   0.0487
+POS Terminal   0.0173  113237   0.1618   0.1623
+Smart Watch    0.0170   21106   0.0302   0.0307
+Tablet         0.0170   27688   0.0396   0.0397
+Windows PC     0.0161   80934   0.1156   0.1156
+iPhone         0.0172  164691   0.2353   0.2348
+--- is_foreign_transaction (unseen in test: set())
+                          mean    size  tr_freq  te_freq
+is_foreign_transaction                                  
+False                   0.0148  687862   0.9827   0.9826
+True                    0.1257   12098   0.0173   0.0174
+--- is_new_merchant (unseen in test: set())
+                   mean    size  tr_freq  te_freq
+is_new_merchant                                  
+False            0.0112  593240   0.8475   0.8472
+True             0.0473  106720   0.1525   0.1528
+--- used_vpn (unseen in test: set())
+            mean    size  tr_freq  te_freq
+used_vpn                                  
+False     0.0150  676295   0.9662    0.967
+True      0.0655   23665   0.0338    0.033
+--- ip_country_mismatch (unseen in test: set())
+                       mean    size  tr_freq  te_freq
+ip_country_mismatch                                  
+False                0.0143  688648   0.9838    0.984
+True                 0.1650   11312   0.0162    0.016
+--- billing_shipping_mismatch (unseen in test: set())
+                             mean    size  tr_freq  te_freq
+billing_shipping_mismatch                                  
+False                      0.0152  690906   0.9871   0.9869
+True                       0.1299    9054   0.0129   0.0131
+--- is_ai_generated_scam_attempt (unseen in test: set())
+                                mean    size  tr_freq  te_freq
+is_ai_generated_scam_attempt                                  
+False                         0.0163  697661   0.9967   0.9966
+True                          0.1522    2299   0.0033   0.0034
+
+=== NUMERIC: fraud-rate by decile + KS train vs test + PSI ===
+amount_usd [0.0163 0.015  0.0158 0.0137 0.0146 0.012  0.0141 0.0165 0.0198 0.0292]
+hours_since_last_txn [0.0298 0.0202 0.0177 0.0159 0.0148 0.0139 0.0134 0.0139 0.014  0.0134]
+txn_count_last_24h [0.0061 0.0128 0.0166 0.0198 0.0259 0.0378]
+distance_from_home_km [0.0157 0.0167 0.0176 0.0159 0.0173 0.0163 0.0166 0.017  0.0167 0.0172]
+card_age_months [0.0166 0.016  0.0169 0.016  0.0166 0.0176 0.0183 0.0147 0.017  0.017 ]
+customer_age [0.0041 0.006  0.0149 0.0148 0.0162 0.0175 0.0172 0.0215 0.0288 0.0276]
+account_balance_usd [0.0166 0.0164 0.0161 0.0163 0.0173 0.0165 0.0169 0.0146 0.0174 0.0189]
+cvv_retry_count [0.0167]
+velocity_score [0.0012 0.0057 0.0068 0.0102 0.0146 0.0139 0.0167 0.0229 0.023  0.0526]
+time_of_day_hour [0.016  0.0172 0.0169 0.0171 0.0171 0.0163 0.0166 0.0163 0.0168 0.0167]
+day_of_week [0.0162 0.0167 0.0164 0.0168 0.0168 0.0178]
+merchant_risk_score [0.0016 0.0027 0.0065 0.0065 0.0085 0.0145 0.0202 0.0207 0.0317 0.0548]
+prior_disputes [0.0166 0.0302]
+                      col   ks_stat      ks_p       psi
+0              amount_usd  0.001534  0.705827  0.000041
+1    hours_since_last_txn  0.001377  0.819931  0.000043
+2      txn_count_last_24h  0.000653  0.999991  0.000021
+3   distance_from_home_km  0.001969  0.389044  0.000034
+4         card_age_months  0.002664  0.101382  0.000058
+5            customer_age  0.000800  0.999285  0.000023
+6     account_balance_usd  0.001858  0.462867  0.000041
+7         cvv_retry_count  0.000077  1.000000  0.000000
+8          velocity_score  0.001385  0.814695  0.000036
+9        time_of_day_hour  0.001568  0.679301  0.000061
+10            day_of_week  0.003825  0.004277  0.000089
+11    merchant_risk_score  0.002152  0.284567  0.000096
+12         prior_disputes  0.000825  0.998805  0.000005
+
+=== DUPLICATES ===
+exact dup feature rows within train: 0
+exact dup feature rows within test: 0
+test rows whose features exactly appear in train: 0
+
+=== CORRELATIONS (numeric+bool vs target, Spearman) ===
+hours_since_last_txn           -0.0303
+time_of_day_hour               -0.0001
+card_age_months                 0.0008
+distance_from_home_km           0.0017
+account_balance_usd             0.0028
+day_of_week                     0.0036
+amount_usd                      0.0199
+prior_disputes                  0.0234
+txn_count_last_24h              0.0545
+customer_age                    0.0554
+is_ai_generated_scam_attempt    0.0607
+used_vpn                        0.0712
+velocity_score                  0.0936
+billing_shipping_mismatch       0.1011
+is_new_merchant                 0.1014
+merchant_risk_score             0.1105
+is_foreign_transaction          0.1128
+ip_country_mismatch             0.1483
+cvv_retry_count                 0.1936
+
+=== ID vs target (ordering leakage check) ===
+[0.0167  0.01587 0.01712 0.01734 0.01713 0.01686 0.01673 0.01626 0.01696
+ 0.01603]
+
+=== ROWS with odd values (negatives / out-of-range) ===
+amount_usd neg: 0 0
+hours_since_last_txn neg: 0 0
+txn_count_last_24h neg: 0 0
+distance_from_home_km neg: 0 0
+card_age_months neg: 0 0
+customer_age neg: 0 0
+account_balance_usd neg: 0 0
+cvv_retry_count neg: 0 0
+velocity_score neg: 0 0
+time_of_day_hour neg: 0 0
+day_of_week neg: 0 0
+merchant_risk_score neg: 0 0
+prior_disputes neg: 0 0
+time_of_day_hour range 0 23 day_of_week [0, 1, 2, 3, 4, 5, 6]

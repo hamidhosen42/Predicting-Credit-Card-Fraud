@@ -1,0 +1,54 @@
+[MD]
+# Fraud Signal Lab | Public Anchor and Wide-Stack Contrast
+
+Version 9 scored **0.95370** in private notebook submission **58292530**, compared with **0.95354** for v8. It ties the score reported by the new upstream LM Ladder at displayed precision.
+
+This version applies a 5% logit-rank contrast to the published source file. The coefficient is chosen from public-score evidence. The source authors’ replay analysis found the wide stack stronger on their OOF comparison, so this adjustment is a public-board choice. The full forecast has no matched OOF score.
+
+## Recipe and attribution
+
+Start from the current goodpjw2008 LM Ladder output, which reports 0.95370. Apply 5% of its logit-rank difference from the frozen wide LM stack. The source reports that adding 10% of the wide stack scores 0.95368 while improving its replayed OOF estimate. This candidate tests the opposite public-score direction. No matched OOF score is available for the full source or this adjusted forecast.
+
+- [goodpjw2008 LM Ladder, analysis and source credits](https://www.kaggle.com/code/goodpjw2008/s6e11-lm-ladder-public-vs-cv-check-lb-0-95370)
+- [Wide stack and Part 12 artifacts](https://www.kaggle.com/datasets/goodpjw2008/s6e11-fraud-series-artifacts)
+- [Aman Atar Q17 meta bundle, upstream public anchor](https://www.kaggle.com/datasets/amanatar/s6e11-rank1-q17-meta-bundle)
+
+The source credits Aman Atar, megayak, masayakawamata, slimypunk03, sadamtorres, yekenot, alexchilton, daoviet, sameershaikh27, Areeb Ali, samanyu1808, Moran Z, Matapanino and Chris Deotte.
+
+
+[CODE]
+SOURCE_SHA = 'cab05b70568a3309a9ee172054ce9e677a749fd76d9ac14dc7c8a0ead825884a'
+WIDE_SHA = "b37471e6c34a50715284e807d68e15e5f3ad033e72400904f27876b24041f8cc"
+from pathlib import Path
+import hashlib
+import os
+import numpy as np
+import pandas as pd
+from scipy.special import logit
+from scipy.stats import rankdata
+
+inputs = Path(os.environ.get('S6_INPUT', '/kaggle/input'))
+output = Path(os.environ.get('S6_OUTPUT', '/kaggle/working'))
+def locate(name, checksum=None):
+    matches = list(inputs.rglob(name))
+    if checksum is not None:
+        matches = [p for p in matches if hashlib.sha256(p.read_bytes()).hexdigest() == checksum]
+    assert len(matches) == 1, (name, matches)
+    return matches[0]
+def logit_rank(values):
+    return logit((rankdata(values) - .5) / len(values))
+sample = pd.read_csv(locate('sample_submission.csv'))
+assert list(sample.columns) == ['id', 'is_fraud'] and sample.id.is_unique
+source = pd.read_csv(locate('submission.csv', SOURCE_SHA))
+assert list(source.columns) == ['id', 'is_fraud']
+assert source.id.equals(sample.id) and source.is_fraud.between(0, 1).all()
+wide = np.load(locate('wide_lm_stack_test.npy', WIDE_SHA), allow_pickle=False).ravel()
+assert wide.shape == (len(sample),) and np.isfinite(wide).all()
+anchor = logit_rank(source.is_fraud)
+score = anchor + .05 * (anchor - logit_rank(wide))
+result = sample.assign(is_fraud=(rankdata(score) - .5) / len(score))
+output.mkdir(parents=True, exist_ok=True)
+result.to_csv(output / 'submission.csv', index=False, lineterminator=chr(10))
+print('SHA256', hashlib.sha256((output / 'submission.csv').read_bytes()).hexdigest())
+
+

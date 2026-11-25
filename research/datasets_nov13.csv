@@ -1,0 +1,40 @@
+dariushafshar/s6e11-golem-oof-library,"S6E11 OOF library - 9 models, frozen folds",76962207,2026-11-10 15:38:57.440000,177,0,0.9411765
+goodpjw2008/s6e11-oof-bank,"S6E11 OOF Bank: 70 Members, Same 5 Folds",259968203,2026-11-03 16:00:24.543000,2356,0,0.64705884
+daoviet/s6e11-gp-dvae-orthogonal-apex,S6E11 GP and DVAE Orthogonal Apex,14893321,2026-11-13 05:29:58.340000,103,0,0.29411766
+amanatar/s6e11-rank1-q17-meta-bundle,S6E11 Rank #1 Q17 Meta Bundle,64592945,2026-11-12 14:04:45.277000,38,1,0.1875
+goodpjw2008/s6e11-target-first-gpt2-seed-2026,S6E11 Target-First GPT-2 Seed 2026,7465705,2026-11-12 09:14:44.553000,98,1,0.375
+alexchilton/s6e11-oof-predictions,S6E11 OOF + test predictions (15 models),229776751,2026-11-12 08:22:15.010000,1243,0,0.5
+goodpjw2008/s6e11-compact-lm-seed7,S6E11 Compact Target-First LM Seed 7,29140672,2026-11-12 08:04:21.997000,270,0,0.375
+amanatar/s6e11-sovereign-oof-test-and-orthogonal-vault,S6E11 Sovereign OOF+Test & Orthogonal Vault,65342999,2026-11-11 02:54:55.807000,297,0,0.64705884
+aphoristicartist/s6e11-detective-weights,s6e11-detective-weights,462714314,2026-11-10 23:11:38.847000,47,0,0.375
+keshigami/model-vs-one-line-rule-six-kaggle-starters,Model vs one-line rule: 6 Kaggle starters,1675,2026-11-10 15:56:19.047000,13,0,1
+aphoristicartist/s6e11-detective-data,s6e11-detective-data,665173,2026-11-10 15:55:57.537000,31,0,0.23529412
+amanatar/s6e11-strike10-podium-apex-095340,S6E11 Strike 10 Podium Apex LB 0.95340,9104774,2026-11-10 13:22:20.547000,117,0,0.3529412
+rajibbahar/ps-s6e11-experiment-results,PS S6E11 Fraud Experiment Results,1814,2026-11-09 21:37:53.863000,28,0,0.8235294
+sometimessubodh/ps6e11-dataset,PS6E11 38 Features and Leak-Safe OOF/Test Preds,131372929,2026-11-09 11:51:13.290000,359,4,1
+sk20220623/s6e11-oof-predictions,S6E11 OOF Predictions Library,173095936,2026-11-09 11:43:36.793000,113,1,0.1875
+moranzavdi/s6e11-strike9-lb-095330,S6E11 Strike9 LB 0.95330 Frozen Submission,3619611,2026-11-09 09:08:05.577000,145,0,0.64705884
+xiao789/s6e11-w8-blend-archive,S6E11 W8 Blend Archive,33864489,2026-11-08 07:20:01.207000,64,0,0.4375
+megayak/s6e11-target-first-lm,S6E11 target-first LM predictions,3550536,2026-11-08 00:26:15.647000,607,1,0.3125
+goodpjw2008/s6e11-fraud-series-artifacts,S6E11 Fraud Series Artifacts,135687080,2026-11-07 23:52:13.130000,1548,6,0.4375
+lucifer19/golden-signal-v5-scored-predictions,Golden Signal V5 Scored Predictions,11184300,2026-11-07 12:17:18.480000,61,0,0.5882353
+alexchilton/s6e11-frozen-public-banks,S6E11 frozen public prediction banks,14117024,2026-11-07 08:11:03.773000,109,0,0.375
+amanatar/s6e11-rank3-artifacts,S6E11 | Credit Card Fraud Sovereign Ensemble Vault,19362145,2026-11-06 20:12:10.927000,156,0,0.29411766
+nina2025/ps-s6e11-03,PS-s6e11-03,52826565,2026-11-06 17:27:39.573000,112,3,0.1764706
+masayakawamata/s6e11-public-stack-v10-outputs,S6E11 Public Stack v10 Output Archive,19766204,2026-11-06 01:30:11.153000,235,0,0.5294118
+masayakawamata/s6e11-tabpack-cpu-starter-predictions,S6E11 TabPack CPU Starter Predictions,17591278,2026-11-06 00:26:32.077000,243,0,0.5294118
+georgymamarin/s6e11-audited-glm-offset-blend,S6E11 Fraud: AUC vs Review Budgets,2333,2026-11-05 19:38:35.113000,71,9,0.47058824
+queyrusi/fraud-shared-digit-cnn-weights,Fraud shared digit CNN: weights and training,20529065,2026-11-05 04:27:46.523000,459,0,0.5
+sadamtorres/ps-s6e11-tabpfn-gbdt-oof-test-pairs,PS S6E11 · TabPFN-3.5 + GBDT OOF/test pairs,149150734,2026-11-04 19:51:32.317000,706,1,0.64705884
+malyshevdanil/s6e11-nov04-v11-selected-inputs,S6E11 Nov04 V11 Selected Inputs,6225319,2026-11-04 00:04:15.277000,77,1,0.23529412
+dosomethingbetter/s6e11-story-bal-best,s6e11-story-bal-best,463300833,2026-11-03 18:24:35.750000,53,0,0.25
+masayakawamata/s6e11-gpt2-target-first-oof,S6E11 GPT-2 Target-First OOF and Test Predictions,7731555,2026-11-03 13:21:09.043000,436,1,0.5
+malyshevdanil/s6e11-rank-displacement-v10,S6E11 Rank Displacement V10,6409464,2026-11-03 10:01:54.633000,93,1,0.29411766
+dosomethingbetter/s6e11-gpt2-replica-best,s6e11-gpt2-replica-best,463325619,2026-11-03 09:30:25.040000,96,1,0.25
+malyshevdanil/s6e11-pooled-stack-v9,S6E11 Pooled Stack V9 Artifacts,122363140,2026-11-03 02:38:22.743000,351,2,0.29411766
+milanfx/s6e11originaldata,S6E11OriginalData,665173,2026-11-02 17:07:16.150000,21,0,0.23529412
+malyshevdanil/s6e11-digit-token-full-refit-artifacts,S6E11 Digit Token Full Refit Artifacts,8588007,2026-11-02 08:22:01.453000,189,3,0.3125
+masayakawamata/s6e11-saved-study-records,S6E11 series: saved study records,306156945,2026-11-01 22:35:26.590000,349,0,0.29411766
+wguesdon/s6e11-tree-ensemble-predictions,S6E11 Tree Ensemble Predictions,115874960,2026-11-01 13:52:49.857000,386,1,0.47058824
+malyshevdanil/s6e11-cross-fitted-artifacts,S6E11 Cross-Fitted Tree Artifacts,57864525,2026-11-01 10:55:06.177000,393,1,0.47058824
+mathsonchain/s6e11-fraud-oof-test-17-single-models,"S6E11 Fraud: OOF + Test, 17 Single Models",120568923,2026-11-07 21:47:57.393000,218,0,0.75

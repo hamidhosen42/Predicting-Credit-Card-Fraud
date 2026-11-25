@@ -1,0 +1,19 @@
+{
+ "id": "hosen42/s6e11-e1-orthogonal-step",
+ "title": "S6E11 E1 orthogonal step",
+ "code_file": "s6e11-e1-orthogonal-step.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "hosen42/s6e11-e1-inputs-public"
+ ],
+ "competition_sources": [
+  "playground-series-s6e11"
+ ],
+ "kernel_sources": [],
+ "model_sources": []
+}

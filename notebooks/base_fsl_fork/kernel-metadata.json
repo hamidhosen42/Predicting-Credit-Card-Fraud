@@ -1,0 +1,25 @@
+{
+  "id": "hosen42/fraud-signal-lab-gpt-2-and-glm-fusion-132f4a",
+  "id_no": 144728886,
+  "title": "Fraud Signal Lab | GPT-2 and GLM Fusion 132f4a",
+  "code_file": "fraud-signal-lab-gpt-2-and-glm-fusion-132f4a.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "goodpjw2008/s6e11-fraud-series-artifacts"
+  ],
+  "kernel_sources": [
+    "goodpjw2008/s6e11-lm-ladder-ladder-meets-stack-lb-0-95432"
+  ],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

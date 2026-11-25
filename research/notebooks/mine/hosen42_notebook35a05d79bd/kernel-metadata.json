@@ -1,0 +1,21 @@
+{
+  "id": "hosen42/notebook35a05d79bd",
+  "id_no": 144738919,
+  "title": "notebook35a05d79bd",
+  "code_file": "notebook35a05d79bd.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "None"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "hosen42/s6e11-x3-step-w-momentum",
+ "title": "S6E11 X3 step W momentum",
+ "code_file": "s6e11-x3-step-w-momentum.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "hosen42/s6e11-x3-inputs"
+ ],
+ "competition_sources": [
+  "playground-series-s6e11"
+ ],
+ "kernel_sources": [],
+ "model_sources": []
+}

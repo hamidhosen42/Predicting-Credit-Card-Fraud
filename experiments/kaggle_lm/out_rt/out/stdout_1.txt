@@ -1,0 +1,15 @@
+11-19 14:47:21 [shard 1] device Tesla T4 rows 499972 T 72 V 1372
+11-19 14:55:36 [shard 1] order 1/6 done, 1011 rows/s
+11-19 15:03:55 [shard 1] order 2/6 done, 1007 rows/s
+11-19 15:12:14 [shard 1] order 3/6 done, 1005 rows/s
+11-19 15:20:32 [shard 1] order 4/6 done, 1005 rows/s
+11-19 15:28:50 [shard 1] order 5/6 done, 1005 rows/s
+11-19 15:37:08 [shard 1] order 6/6 done, 1004 rows/s
+11-19 15:37:11 [shard 1] T 0.5: train-row AUC 0.922163
+11-19 15:37:11 [shard 1] T 0.6: train-row AUC 0.922805
+11-19 15:37:11 [shard 1] T 0.7: train-row AUC 0.923218
+11-19 15:37:11 [shard 1] T 0.8: train-row AUC 0.923478
+11-19 15:37:11 [shard 1] T 0.9: train-row AUC 0.923639
+11-19 15:37:11 [shard 1] T 1.0: train-row AUC 0.923739
+11-19 15:37:12 [shard 1] field-sum T1 AUC 0.923607
+11-19 15:37:12 [shard 1] DONE

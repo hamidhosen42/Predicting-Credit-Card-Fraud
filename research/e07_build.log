@@ -1,0 +1,17 @@
+F13 fold-mean 0.952597
+z1     train rows  12736 frauds 0  test rows 5467
+   F13 + z1 to bottom: +2.93 pts (5/5) [3.01, 2.63, 2.65, 2.32, 4.03]
+z1|z2  train rows  18787 frauds 0  test rows 8076
+   F13 + z1|z2 to bottom: +3.75 pts (5/5) [3.72, 3.42, 3.5, 2.83, 5.28]
+all4   train rows  39149 frauds 0  test rows 16730
+   F13 + all4 to bottom: +5.09 pts (5/5) [5.21, 4.8, 4.74, 3.58, 7.12]
+mean F13 rank-pct of all-zone rows per fold: 0.0862
+(a) F14N recipe with PW stack: 0.953020 +33.75 (5/5) [27.8, 23.2, 34.4, 21.6, 61.8]
+(b) nested weights LR+W+D       +0.07 (4/5) [0.0, 0.1, 0.1, 0.2, -0.1] w [0.474, 0.454, 0.458]
+(b) nested weights PW+W+D      +32.88 (5/5) [28.0, 23.3, 33.8, 21.6, 57.7] w [0.441, 0.467, 0.481]
+(b) nested weights LR+PW+W+D   +31.96 (5/5) [25.7, 25.0, 32.7, 22.7, 53.7] w [0.317, 0.408, 0.328, 0.333]
+(c) corr of fold-ranked comps: [[1.0, 0.9519, 0.9984, 0.9982], [0.9519, 1.0, 0.9456, 0.9449], [0.9984, 0.9456, 1.0, 0.9994], [0.9982, 0.9449, 0.9994, 1.0]]
+(c) negatives in F14N quantile 0-0.5: AUC(all pos vs these neg) change +11.22 pts
+(c) negatives in F14N quantile 0.5-0.9: AUC(all pos vs these neg) change +39.79 pts
+(c) negatives in F14N quantile 0.9-0.99: AUC(all pos vs these neg) change +131.57 pts
+(c) negatives in F14N quantile 0.99-1: AUC(all pos vs these neg) change +272.21 pts

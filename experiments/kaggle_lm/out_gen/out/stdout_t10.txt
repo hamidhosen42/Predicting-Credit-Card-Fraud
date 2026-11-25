@@ -1,0 +1,19 @@
+11-19 16:49:16 [t10] device Tesla T4 N 700000 T 1.0 p_fraud 0.25 TMAX 72
+11-19 16:50:00 [t10] 40960/700000 rows, 937 rows/s, complete 1.0000
+11-19 16:50:43 [t10] 81920/700000 rows, 945 rows/s, complete 1.0000
+11-19 16:51:26 [t10] 122880/700000 rows, 945 rows/s, complete 1.0000
+11-19 16:52:10 [t10] 163840/700000 rows, 943 rows/s, complete 1.0000
+11-19 16:52:54 [t10] 204800/700000 rows, 941 rows/s, complete 1.0000
+11-19 16:53:38 [t10] 245760/700000 rows, 941 rows/s, complete 1.0000
+11-19 16:54:21 [t10] 286720/700000 rows, 941 rows/s, complete 1.0000
+11-19 16:55:05 [t10] 327680/700000 rows, 940 rows/s, complete 1.0000
+11-19 16:55:49 [t10] 368640/700000 rows, 940 rows/s, complete 1.0000
+11-19 16:56:32 [t10] 409600/700000 rows, 940 rows/s, complete 1.0000
+11-19 16:57:16 [t10] 450560/700000 rows, 940 rows/s, complete 1.0000
+11-19 16:58:00 [t10] 491520/700000 rows, 939 rows/s, complete 1.0000
+11-19 16:58:43 [t10] 532480/700000 rows, 940 rows/s, complete 1.0000
+11-19 16:59:27 [t10] 573440/700000 rows, 939 rows/s, complete 1.0000
+11-19 17:00:11 [t10] 614400/700000 rows, 939 rows/s, complete 1.0000
+11-19 17:00:54 [t10] 655360/700000 rows, 939 rows/s, complete 1.0000
+11-19 17:01:38 [t10] 696320/700000 rows, 939 rows/s, complete 1.0000
+11-19 17:01:49 [t10] done 700000 rows in 12.5 min; complete 1.0000; fraud 0.2505

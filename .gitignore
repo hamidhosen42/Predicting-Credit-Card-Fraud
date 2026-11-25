@@ -1,0 +1,47 @@
+# secrets
+token.txt
+*.token
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# competition data, downloaded banks, untrusted downloads, outputs (too large / not redistributable)
+data/
+banks/
+banks_new/
+public_files/
+incoming/
+submissions/files/
+*.zip
+*.npy
+*.npz
+*.parquet
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.joblib
+*.feather
+*.h5
+
+# large experiment artifacts
+experiments/oof/
+experiments/stack_oof/
+experiments/lm/*/
+experiments/kaggle_*/**/output/
+experiments/**/*.out
+experiments/**/*.log
+research/*.csv.gz
+# third-party notebook/discussion copies and notebook input datasets
+research/notebooks/src*/
+research/notebooks/_extract_*.json
+research/discussions/raw/
+notebooks/**/local_input/
+notebooks/**/dataset*/
+notebooks/**/output/
+*.csv
+!experiments/*.csv
+!research/*.csv

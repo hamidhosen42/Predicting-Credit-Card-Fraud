@@ -1,0 +1,23 @@
+11-14 13:51:31 [fold 4] GPU Tesla T4 T 72 V 1372
+11-14 13:55:03 [fold 4] ep 1/4 step 1000/4374 loss 1.1066 655 rows/s
+11-14 13:58:21 [fold 4] ep 1/4 step 2000/4374 loss 1.0806 651 rows/s
+11-14 14:01:39 [fold 4] ep 1/4 step 3000/4374 loss 1.0688 650 rows/s
+11-14 14:04:56 [fold 4] ep 1/4 step 4000/4374 loss 1.0634 649 rows/s
+11-14 14:06:10 [fold 4] epoch 1/4 done, 14.4 min
+11-14 14:09:28 [fold 4] ep 2/4 step 1000/4374 loss 1.0586 649 rows/s
+11-14 14:12:47 [fold 4] ep 2/4 step 2000/4374 loss 1.0558 648 rows/s
+11-14 14:16:05 [fold 4] ep 2/4 step 3000/4374 loss 1.0545 648 rows/s
+11-14 14:19:24 [fold 4] ep 2/4 step 4000/4374 loss 1.0537 647 rows/s
+11-14 14:20:38 [fold 4] epoch 2/4 done, 28.8 min
+11-14 14:23:57 [fold 4] ep 3/4 step 1000/4374 loss 1.0505 647 rows/s
+11-14 14:27:15 [fold 4] ep 3/4 step 2000/4374 loss 1.0499 647 rows/s
+11-14 14:30:34 [fold 4] ep 3/4 step 3000/4374 loss 1.0506 646 rows/s
+11-14 14:33:53 [fold 4] ep 3/4 step 4000/4374 loss 1.0487 646 rows/s
+11-14 14:35:07 [fold 4] epoch 3/4 done, 43.3 min
+11-14 14:38:26 [fold 4] ep 4/4 step 1000/4374 loss 1.0474 646 rows/s
+11-14 14:41:45 [fold 4] ep 4/4 step 2000/4374 loss 1.0471 646 rows/s
+11-14 14:45:04 [fold 4] ep 4/4 step 3000/4374 loss 1.0456 646 rows/s
+11-14 14:48:23 [fold 4] ep 4/4 step 4000/4374 loss 1.0466 646 rows/s
+11-14 14:49:37 [fold 4] epoch 4/4 done, 57.8 min
+11-14 15:08:07 [fold 4] AUC 0.944591 (one order 0.943483)
+11-14 15:27:55 [fold 4] train 57.9 min, score 38.3 min. DONE

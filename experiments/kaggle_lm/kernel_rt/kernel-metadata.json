@@ -1,0 +1,15 @@
+{
+ "id": "hosen42/s6e11-replica-temp",
+ "title": "s6e11-replica-temp",
+ "code_file": "s6e11-replica-temp.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": false,
+ "dataset_sources": [
+  "hosen42/s6e11-lm-inputs"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}
