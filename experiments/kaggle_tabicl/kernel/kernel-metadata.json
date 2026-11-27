@@ -1,0 +1,3 @@
+{"id": "hosen42/s6e11-tabicl", "title": "s6e11-tabicl", "code_file": "s6e11-tabicl.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": [],
+ "competition_sources": ["playground-series-s6e11"], "kernel_sources": []}

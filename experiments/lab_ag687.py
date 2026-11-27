@@ -29,3 +29,14 @@ print(f"cos(AG-AE, AE-AC) {np.dot(d, AE-AC)/np.linalg.norm(d)/np.linalg.norm(AE-
 C3 = {"Q6_AG_mAE200c": Zr(AG + 2.0 * dc), "Q7_AG_mAE300c": Zr(AG + 3.0 * dc), "Q8_AG_mAE200c95": Zr(AG + 2.0 * cl(d, 0.95))}
 for n, v in C3.items():
     pd.DataFrame({"id": ids, "is_fraud": v}).to_csv(SUB + n + ".csv", index=False); print(n, f"corr AG {np.corrcoef(v, U(AG))[0,1]:.7f}")
+# round 4: k 2.0 = 0.95693 (peak ~k 1, 0.95715) -> clip level at k 1
+C4 = {"R1_AG_mAE100c95": Zr(AG + 1.0 * cl(d, 0.95)), "R2_AG_mAE125c": Zr(AG + 1.25 * dc)}
+for n, v in C4.items():
+    pd.DataFrame({"id": ids, "is_fraud": v}).to_csv(SUB + n + ".csv", index=False); print(n, f"corr Q2 {np.corrcoef(v, U(AG + 1.0 * dc))[0,1]:.7f}")
+# round 5: monya1 file = 0.95700 (AG 0.95687, R1 0.95716); add its move from AG on top of R1
+MO = get("../banks_new/nov25/monya1_s6e11-zero-fraud-zones-and-rank-extrapolation/submission.csv"); dm = MO - AG
+print(f"cos(monya-AG, AG-AE) {np.dot(dm, d)/np.linalg.norm(dm)/np.linalg.norm(d):.3f}; rms {np.sqrt(np.mean(dm**2)):.4f}")
+R1b = AG + 1.0 * cl(d, 0.95)
+C5 = {"S2_R1_plusMO50": Zr(R1b + 0.5 * cl(dm, 0.99)), "S3_R1_plusMO100": Zr(R1b + 1.0 * cl(dm, 0.99))}
+for n, v in C5.items():
+    pd.DataFrame({"id": ids, "is_fraud": v}).to_csv(SUB + n + ".csv", index=False); print(n, f"corr R1 {np.corrcoef(v, U(R1b))[0,1]:.7f}")
